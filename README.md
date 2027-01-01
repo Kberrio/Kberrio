@@ -1,4 +1,4 @@
-![Kevin · AI Development and Forward-Deployed Engineering](./banner.webp?v=graphite)
+![Kevin · AI Development and Forward-Deployed Engineering](https://raw.githubusercontent.com/Kberrio/Kberrio/fc4dc108d90616830afb5dac3389a570ea2bdb58/banner.webp)
 
 I’m a solutions architect who builds AI tools alongside the teams that use them. I start with a task someone does by hand, connect a prototype to the systems they already use, and work through the cases where it breaks.
 
