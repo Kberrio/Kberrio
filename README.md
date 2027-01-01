@@ -1,4 +1,4 @@
-![Kevin · AI Development and Forward-Deployed Engineering](./trace.svg)
+![Kevin · AI Development and Forward-Deployed Engineering](./banner.webp)
 
 I’m a solutions architect who builds AI tools alongside the teams that use them. I start with a task someone does by hand, connect a prototype to the systems they already use, and work through the cases where it breaks.
 
