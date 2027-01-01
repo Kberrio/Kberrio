@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 238" width="1000" height="238" role="img" aria-labelledby="title desc">
+  <title id="title">Kevin · Observability and Automation</title>
+  <desc id="desc">A request trace fans out into nested spans in shades of turquoise, blue and amber.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".4">
+      <stop stop-color="#0a1425"/><stop offset="1" stop-color="#10283b"/>
+    </linearGradient>
+    <linearGradient id="wash">
+      <stop stop-color="#132a40" stop-opacity="0"/><stop offset="1" stop-color="#1e6e7e" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="mint">
+      <stop stop-color="#41d5c0"/><stop offset="1" stop-color="#89f1de"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#91cfe9" opacity=".2"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="238" rx="18" fill="url(#sky)"/>
+  <rect x="385" width="615" height="238" rx="18" fill="url(#wash)"/>
+  <rect x="430" y="10" width="550" height="218" fill="url(#grid)"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="47" y="119" font-size="82" font-weight="700" letter-spacing="-3" fill="#f5faff">Kevin</text>
+    <text x="51" y="167" font-size="26" font-weight="400" fill="#bed5e6">Observability &amp; Automation</text>
+  </g>
+  <g fill="none" stroke="#6796ac" stroke-width="2">
+    <path d="M499 60v19q0 10 10 10h26m17 0v24q0 10 10 10h29m-39-10v34q0 10 10 10h144m22 0v22q0 10 10 10h28"/>
+  </g>
+  <g fill="url(#mint)">
+    <rect x="480" y="48" width="455" height="14" rx="7"/>
+    <rect x="527" y="82" width="356" height="14" rx="7"/>
+  </g>
+  <g fill="#7eb6ff">
+    <rect x="579" y="116" width="106" height="14" rx="7"/>
+    <rect x="697" y="150" width="168" height="14" rx="7"/>
+  </g>
+  <rect x="753" y="182" width="79" height="14" rx="7" fill="#ffbf72"/>
+  <path d="M810 25v185" stroke="#f9c785" stroke-dasharray="3 5" stroke-width="1.5" opacity=".65"/>
+  <circle cx="810" cy="189" r="16" fill="#ffd899" opacity=".17"/>
+  <circle cx="810" cy="189" r="6" fill="#fff3d9" stroke="#553920" stroke-width="2"/>
+</svg>
