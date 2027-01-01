@@ -1,40 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 238" width="1000" height="238" role="img" aria-labelledby="title desc">
-  <title id="title">Kevin · Observability and Automation</title>
-  <desc id="desc">A request trace fans out into nested spans in shades of turquoise, blue and amber.</desc>
+  <title id="title">Kevin · AI Development &amp; Forward-Deployed Engineering</title>
+  <desc id="desc">Three paths converge at a central node, branch out for parallel work and meet again at a single endpoint.</desc>
   <defs>
     <linearGradient id="sky" x2="1" y2=".4">
       <stop stop-color="#0a1425"/><stop offset="1" stop-color="#10283b"/>
     </linearGradient>
-    <linearGradient id="wash">
-      <stop stop-color="#132a40" stop-opacity="0"/><stop offset="1" stop-color="#1e6e7e" stop-opacity=".18"/>
+    <radialGradient id="glow">
+      <stop stop-color="#39dbc2" stop-opacity=".21"/><stop offset="1" stop-color="#0e2736" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wire">
+      <stop stop-color="#82afff" stop-opacity=".15"/><stop offset=".38" stop-color="#79b9ff"/>
+      <stop offset=".68" stop-color="#69e2d0"/><stop offset="1" stop-color="#ffd18f"/>
     </linearGradient>
-    <linearGradient id="mint">
-      <stop stop-color="#41d5c0"/><stop offset="1" stop-color="#89f1de"/>
-    </linearGradient>
-    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="1" fill="#91cfe9" opacity=".2"/>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.15" fill="#a1cded" opacity=".21"/>
     </pattern>
   </defs>
   <rect width="1000" height="238" rx="18" fill="url(#sky)"/>
-  <rect x="385" width="615" height="238" rx="18" fill="url(#wash)"/>
-  <rect x="430" y="10" width="550" height="218" fill="url(#grid)"/>
+  <ellipse cx="777" cy="119" rx="223" ry="119" fill="url(#glow)"/>
+  <rect x="547" y="10" width="434" height="216" fill="url(#grid)"/>
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
     <text x="47" y="119" font-size="82" font-weight="700" letter-spacing="-3" fill="#f5faff">Kevin</text>
-    <text x="51" y="167" font-size="26" font-weight="400" fill="#bed5e6">Observability &amp; Automation</text>
+    <text x="51" y="167" font-size="23" font-weight="500" fill="#c9dfec">AI Development &amp; Forward-Deployed Engineering</text>
   </g>
-  <g fill="none" stroke="#6796ac" stroke-width="2">
-    <path d="M499 60v19q0 10 10 10h26m17 0v24q0 10 10 10h29m-39-10v34q0 10 10 10h144m22 0v22q0 10 10 10h28"/>
+  <g transform="translate(80 0) scale(.92 1)">
+  <g stroke="url(#wire)" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M567 58h47c46 0 42 61 91 61h7c49 0 37-61 92-61h14c48 0 34 61 94 61h20"/>
+    <path d="M567 180h47c46 0 42-61 91-61h7c49 0 37 61 92 61h14c48 0 34-61 94-61h20"/>
+    <path d="M574 119h358" stroke="#76c4de" opacity=".7" stroke-dasharray="5 7" stroke-width="2"/>
   </g>
-  <g fill="url(#mint)">
-    <rect x="480" y="48" width="455" height="14" rx="7"/>
-    <rect x="527" y="82" width="356" height="14" rx="7"/>
+  <g stroke="#102438" stroke-width="4" fill="#86baff">
+    <circle cx="615" cy="58" r="8"/><circle cx="615" cy="119" r="8"/><circle cx="615" cy="180" r="8"/>
   </g>
-  <g fill="#7eb6ff">
-    <rect x="579" y="116" width="106" height="14" rx="7"/>
-    <rect x="697" y="150" width="168" height="14" rx="7"/>
+  <g fill="#123345" stroke="#6de9d2" stroke-width="2">
+    <rect x="799" y="46" width="24" height="24" rx="7"/>
+    <rect x="799" y="107" width="24" height="24" rx="7"/>
+    <rect x="799" y="168" width="24" height="24" rx="7"/>
+    <rect x="690" y="99" width="40" height="40" rx="12" transform="rotate(45 710 119)"/>
   </g>
-  <rect x="753" y="182" width="79" height="14" rx="7" fill="#ffbf72"/>
-  <path d="M810 25v185" stroke="#f9c785" stroke-dasharray="3 5" stroke-width="1.5" opacity=".65"/>
-  <circle cx="810" cy="189" r="16" fill="#ffd899" opacity=".17"/>
-  <circle cx="810" cy="189" r="6" fill="#fff3d9" stroke="#553920" stroke-width="2"/>
+  <g fill="#80f3df">
+    <circle cx="811" cy="58" r="4"/><circle cx="811" cy="119" r="4"/><circle cx="811" cy="180" r="4"/>
+    <path d="M710 104q2 13 15 15-13 2-15 15-2-13-15-15 13-2 15-15Z"/>
+  </g>
+  <circle cx="932" cy="119" r="22" fill="#ffc077" opacity=".14"/>
+  <circle cx="932" cy="119" r="11" stroke="#ffc077" stroke-width="2" fill="#172a37"/>
+  <circle cx="932" cy="119" r="5" fill="#ffd393"/>
+  </g>
 </svg>
